@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "name": "Srimathi",
+      "age": "21",
+      "city": "Namakkal",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Nishanth",
+      "age": 18,
+      "city": "Pillanallur"
+    },
+    {
+      "id": "3",
+      "name": "Mainavathi",
+      "age": 32,
+      "city": "Vennandhur"
+    },
+    {
+      "id": "4",
+      "name": "Sankar",
+      "age": 45,
+      "city": "Bhavani"
+    },
+    {
+      "id": "5",
+      "name": " Selvaganapathi",
+      "age": 23,
+      "city": "Coimbatore"
+    },
+    {
+      "id": "6",
+      "name": "soundararajan",
+      "age": 27,
+      "city": "Coimbatore"
+    },
+    {
+      "id": "7",
+      "name": "Jaya Priya",
+      "age": 23,
+      "city": "Tharamangalam"
+    },
+    {
+      "id": "8",
+      "name": "Magil Iniyan",
+      "age": 5,
+      "city": "Coimbatore"
+    },
+    {
+      "id": "9",
+      "name": "Mathi Maran",
+      "age": 3,
+      "city": "Gurusamipalaiyam"
+    },
+    {
+      "id": "10",
+      "name": "Sumithran",
+      "age": 8,
+      "city": "Chennai"
+    },
+    {
+      "id": "12",
+      "name": "nan than",
+      "age": "40",
+      "city": "new york"
+    }
+  ]
+}
